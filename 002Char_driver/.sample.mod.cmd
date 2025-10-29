@@ -1,0 +1,1 @@
+savedcmd_/home/salman/LinuxTutorials/002Char_driver/sample.mod := printf '%s\n'   sample.o | awk '!x[$$0]++ { print("/home/salman/LinuxTutorials/002Char_driver/"$$0) }' > /home/salman/LinuxTutorials/002Char_driver/sample.mod

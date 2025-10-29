@@ -1,0 +1,1 @@
+savedcmd_/home/salman/LinuxTutorials/004PseudoCharDriverMultiple/main.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/salman/LinuxTutorials/004PseudoCharDriverMultiple/main.ko /home/salman/LinuxTutorials/004PseudoCharDriverMultiple/main.o /home/salman/LinuxTutorials/004PseudoCharDriverMultiple/main.mod.o

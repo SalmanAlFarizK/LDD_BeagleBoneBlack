@@ -1,0 +1,1 @@
+savedcmd_/home/salman/LinuxTutorials/004PseudoCharDriverMultiple/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/salman/LinuxTutorials/004PseudoCharDriverMultiple/Module.symvers -T /home/salman/LinuxTutorials/004PseudoCharDriverMultiple/modules.order -i Module.symvers -e 

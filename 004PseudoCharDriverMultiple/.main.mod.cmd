@@ -1,0 +1,1 @@
+savedcmd_/home/salman/LinuxTutorials/004PseudoCharDriverMultiple/main.mod := printf '%s\n'   main.o | awk '!x[$$0]++ { print("/home/salman/LinuxTutorials/004PseudoCharDriverMultiple/"$$0) }' > /home/salman/LinuxTutorials/004PseudoCharDriverMultiple/main.mod

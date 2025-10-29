@@ -1,0 +1,1 @@
+savedcmd_hello.ko := /home/salman/toolchains/arm-gnu-toolchain-12.3.rel1-x86_64-arm-none-linux-gnueabihf/bin/arm-none-linux-gnueabihf-ld -r -EL -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/salman/workspace/ldd/source/bb-kernel/KERNEL/scripts/module.lds -o hello.ko hello.o hello.mod.o .module-common.o

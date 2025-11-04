@@ -1,0 +1,1 @@
+cmd_/home/salman/BBB_Credentials/Array_drv/Module.symvers := sed 's/ko$$/o/' /home/salman/BBB_Credentials/Array_drv/modules.order | scripts/mod/modpost -m    -o /home/salman/BBB_Credentials/Array_drv/Module.symvers -e    -T -
